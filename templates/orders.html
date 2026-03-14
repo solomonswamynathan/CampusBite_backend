@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Orders{% endblock %}
+
+{% block content %}
+<h1>Order Management</h1>
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>Order ID</th>
+            <th>Student ID</th>
+            <th>Vendor ID</th>
+            <th>Total Amount</th>
+            <th>Status</th>
+            <th>Created At</th>
+        </tr>
+    </thead>
+    <tbody id="ordersTable"></tbody>
+</table>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    if (typeof fetchOrders === 'function') {
+        fetchOrders();
+    }
+</script>
+{% endblock %}

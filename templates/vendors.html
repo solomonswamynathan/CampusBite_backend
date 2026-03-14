@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Vendors{% endblock %}
+
+{% block content %}
+<h1>Vendor Management</h1>
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Vendor Name</th>
+            <th>Brand Name</th>
+            <th>Mobile</th>
+            <th>Status</th>
+            <th>Approved</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="vendorsTable"></tbody>
+</table>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    if (typeof fetchVendors === 'function') {
+        fetchVendors();
+    }
+</script>
+{% endblock %}
